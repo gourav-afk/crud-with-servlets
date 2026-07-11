@@ -69,7 +69,7 @@ Tomcat will automatically extract the WAR file and deploy the application at `ht
 
 *Note: In this implementation, data is passed via URL Request Parameters rather than a JSON body to demonstrate parameter extraction using `req.getParameter()`.*
 
-## 🧠 What We Learned
+## 🧠 Key Takeaways
 
 Building this project without Spring Boot revealed the underlying mechanics of Java web development:
 *   **Servlet Container Duties:** How Tomcat acts as a container, parsing raw HTTP streams into `HttpServletRequest` and `HttpServletResponse` objects.
